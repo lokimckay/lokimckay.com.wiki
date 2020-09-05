@@ -1,5 +1,3 @@
-# Docs
-
 # Adding icons through Icomoon
 
 1. Use selection.json generated from http://icomoon.io/app
